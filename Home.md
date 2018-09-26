@@ -1,12 +1,12 @@
-#Welcome to the Meetup2 wiki!
+# Welcome to the Meetup2 wiki!
 
 This details what we will try and cover in our first Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
 
-##What We Will Do
+## What We Will Do
 
 
 
-##What We Will Cover
+## What We Will Cover
 
 
 ## Micro Controllers
