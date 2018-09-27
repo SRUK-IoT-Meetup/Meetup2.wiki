@@ -25,7 +25,7 @@ machine. We are targeting 4.
 * Micropython from Micropython
 
 Get your kit setup on your desk. You should have a power supply, bread board, micro controllers, jumper wire,
-LED's and resistors.
+LED's and resistors. Get your full list [here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/Getting-Setup)
 
 
 ### Take First Steps
