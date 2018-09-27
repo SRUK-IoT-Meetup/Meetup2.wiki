@@ -1,6 +1,6 @@
 # Welcome to the Meetup2 wiki!
 
-![IoT Main Image](SRUK-IoT-Meetup/assets/blob/master/images/iot-main.png)
+![IoT Main Image](/SRUK-IoT-Meetup/assets/blob/master/images/iot-main.png)
 
 
 
