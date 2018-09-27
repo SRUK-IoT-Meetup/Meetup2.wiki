@@ -43,6 +43,36 @@ The chart shows how to measure the impedance of resistors.
 ![resistor color chart](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/resistor_4_band_code.gif)
 
 
+## Run a Program to Blink a Light
+
+The hello world of micro controllers is to make a light blink on the board. Normally each board will have a
+small light that you can control. The idea is to get a program onto your micro controller that can make the light
+turn on. Thus proving the basics are working with your device.
+
+### For Mbed Light Blinking
+
+The embed uses an [oline compiler](https://account.mbed.com/). Once you have created an account on the mbed web site there should already be a hello world program. The program should look exactly like:
+
+```code
+#include "mbed.h"
+ 
+DigitalOut myled(LED1);
+ 
+int main() {
+    while(1) {
+        myled = 1;
+        wait(0.2);
+        myled = 0;
+        wait(0.2);
+    }
+}
+```
+Use your GUI to compile the code in the cloud, then save the binary onto the mass storage device. The mbed
+exposes a drive where you can copy files to as a USB mass storage device. Restart your board by pressing
+the reset pins. You can go directly to an example [here](https://os.mbed.com/users/simon/code/HelloWorld/docs/03c191369089/main_8cpp_source.html)
+
+
+
 
 
  
