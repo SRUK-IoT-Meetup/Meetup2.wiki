@@ -42,7 +42,7 @@ The chart shows how to measure the impedance of resistors.
 
 ![resistor color chart](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/resistor_4_band_code.gif)
 
-[resistor color chart](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/resistor_4_band_code.gif)
+
 
 
  
