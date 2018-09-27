@@ -36,6 +36,8 @@ Learn what GPIO is.
 Learn about a LED.
 Learn about color coding on resistors.
 
+Find out [more here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/Taking-First-Steps)
+
 ## What We Will Cover
 
 The main thing for this month is learning about pull up and pull down resistors.
