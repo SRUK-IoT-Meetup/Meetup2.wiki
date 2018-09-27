@@ -101,7 +101,10 @@ The board looks like:
 To run this demo requires many steps which are fully documented on the Artik website. In this case it's better
 to just link to the Artik documentation, which you can [find here](https://developer.artik.io/documentation/artik-05x/tutorials/blink-an-led.html)
 
+
 ### For Raspberry Pi Light Blinking
 
-
- 
+The Raspberry Pi is a full blown Linux computer. Hence there is no real equivalent for flashing a demo light.
+The abundance of resource for this platform are far superior than what we could achieve here. And for that
+fact we will simply point the user to the Raspberry Pi 'hello world' example to get up and running!
+The Raspberry Pi [Hello World](https://projects.raspberrypi.org/en/projects/demo-programs)
