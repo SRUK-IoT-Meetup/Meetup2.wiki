@@ -40,6 +40,8 @@ As mentioned previously, you will need to use a resistor to limit the current fl
 light. Resistors have color bands to represent it's impedance measured in Ohms.
 The chart shows how to measure the impedance of resistors. 
 
+![resistor color chart](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/resistor_4_band_code.gif)
+
 [resistor color chart](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/resistor_4_band_code.gif)
 
 
