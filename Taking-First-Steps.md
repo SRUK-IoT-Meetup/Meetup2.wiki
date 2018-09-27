@@ -96,7 +96,7 @@ which is a cut down Linux like real time OS. The picture shows the position of o
 lights.
 The board looks like:
 
-![https://github.com/SRUK-IoT-Meetup/assets/blob/master/photos/a053-board-reference-led-test.jpg](artik 53)
+![artik board](https://github.com/SRUK-IoT-Meetup/assets/blob/master/photos/a053-board-reference-led-test.jpg)
 
 To run this demo requires many steps which are fully documented on the Artik website. In this case it's better
 to just link to the Artik documentation, which you can [find here](https://developer.artik.io/documentation/artik-05x/tutorials/blink-an-led.html)
