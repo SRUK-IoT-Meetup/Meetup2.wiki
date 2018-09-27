@@ -46,9 +46,9 @@ and what a short circuit is.
 ## Micro Controllers
 
 We are using 4 different types of micro controllers and miniature computers. 
-* The Raspberry Pi (Zero) and Raspberry Pi3
-* ARM Mbed
-* Samsung TizenRT
-* Micropython controller.
+* The [Raspberry Pi](https://www.raspberrypi.org/) version 3 and zero(W).
+* The ARM [Mbed](https://account.mbed.com)
+* Samsung [TizenRT](https://www.artik.io/)
+* [Micropython](https://micropython.org/) micro controller.
 
  
