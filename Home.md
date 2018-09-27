@@ -7,15 +7,48 @@
 
 This details what we will try and cover in our first Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
 
+
 ## What We Will Do
 
+This meetup is all about getting setup. Learning the basics. Understanding basic concepts. There is no pressure to
+finish anything. And nobody to say you have to follow this guide - I believe this should be about learning and sharing
+in the initial stages. For this month here is the proposal:
 
+
+### Get Setup
+
+From a range of micro controllers and mini computers - select one and see if you can get it setup with your Linux
+machine. We are targeting 4.
+* Raspberry Pi
+* mbed from ARM
+* Artik from Samsung
+* Micropython from Micropython
+
+Get your kit setup on your desk. You should have a power supply, bread board, micro controllers, jumper wire,
+LED's and resistors.
+
+
+### Take First Steps
+
+Get your gitrepo setup.
+Run a program which will blink a light.
+Learn what GPIO is.
+Learn about a LED.
+Learn about color coding on resistors.
 
 ## What We Will Cover
+
+The main thing for this month is learning about pull up and pull down resistors.
+Connecting them to a circuit. What they are for. The big take away is to learn about how not to damage circuits
+and what a short circuit is.
 
 
 ## Micro Controllers
 
-We are using 3 different types of micro controllers and miniature computers. The Raspberry Pi (Zero) and Raspberry Pi3, the ARM Mbed, the Samsung TizenRT and the Micropython controller.
+We are using 4 different types of micro controllers and miniature computers. 
+* The Raspberry Pi (Zero) and Raspberry Pi3
+* ARM Mbed
+* Samsung TizenRT
+* Micropython controller.
 
  
