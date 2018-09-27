@@ -87,8 +87,19 @@ on the micropython web site which are:
 2.   [Getting the python interpreter prompt](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/repl.html) (REPL) over your USB connection.
 3.   [Turning on](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/leds.html) lights and basic concepts.
 
+
 ### For ARTIK Light Blinking
 
+The ARTIK board by our very own Samsung is similar in many ways to other micro controllers in look. It is mounted
+on a dev board to provide access to the module - which is quite small. The board we are using is running TizenRT
+which is a cut down Linux like real time OS. The picture shows the position of on board test switches and LED 
+lights.
+The board looks like:
+
+![https://github.com/SRUK-IoT-Meetup/assets/blob/master/photos/a053-board-reference-led-test.jpg](artik 53)
+
+To run this demo requires many steps which are fully documented on the Artik website. In this case it's better
+to just link to the Artik documentation, which you can [find here](https://developer.artik.io/documentation/artik-05x/tutorials/blink-an-led.html)
 
 ### For Raspberry Pi Light Blinking
 
