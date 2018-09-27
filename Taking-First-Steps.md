@@ -82,9 +82,10 @@ The Micropython board also exposes a USB mass storage device when plugged into y
 you will need to drag and drop ( or copy ) your python files onto the mass storage device and reset the device
 to run the program. There are 3 basic steps to get your device up and running which are far better explained 
 on the micropython web site which are:
-1  [Connecting ](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/script.html) the pyboard and interfacing to it and it's file system
-2  [Getting the python interpreter prompt](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/repl.html) (REPL) over your USB connection.
-3  [Turning on](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/leds.html) lights and basic concepts.
+
+1   [Connecting ](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/script.html) the pyboard and interfacing to it and it's file system
+2   [Getting the python interpreter prompt](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/repl.html) (REPL) over your USB connection.
+3   [Turning on](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/leds.html) lights and basic concepts.
 
 ### For ARTIK Light Blinking
 
