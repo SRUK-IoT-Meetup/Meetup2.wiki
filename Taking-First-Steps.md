@@ -88,7 +88,7 @@ on the micropython web site which are:
 3.   [Turning on](http://docs.micropython.org/en/v1.9.3/pyboard/pyboard/tutorial/leds.html) lights and basic concepts.
 
 If this is too much work. You can simple copy this code to your main.py on your Micropython board which is
-typically on Linux within directory /media/<your-directory>/PYBFLASH/ then press the reset button on your device.
+typically on Linux within directory /media/your-directory/PYBFLASH/ then press the reset button on your device.
 
 ```code
 
