@@ -33,21 +33,32 @@ You will need 3 LED's and 3 10k Ohm resistors with jumper wires.
 Our bread board has a number of rows and lines. Across the top and bottom of the bread board (top and bottom 2 rows)
 the lines of wholes all connected together - providing a continuous line of connectivity. This is typically used to 
 carry GND or +ve power for other parts of the circuit.
+
 The columns in between are connected electrically in a vertical fashion for each column. The circuit breaks in the 
-center.
+center. This is used to connect jumper wires or components to pins on your micro controller.
+
 Connect your pins using jumper wires to a spare column. Then on a column connected to a jumper wire connect one end
 of your resistor. The other end of the resistor should be on a spare column.
+
 Lastly connect your +ve LED pin to the end of your resistor.
 Do this for each resistor and LED light. Have a look at the photo below taken from the ARM website.
 
 ![LEDs on a breadboard](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/rgb1.jpg)
 
+The micro controller has a program written to use pins:
+
+LED	Positive End	Negative End
+Red	p5	GND
+Green	p6	GND
+Blue	p7	GND
+
 
 ## The Program
 
-The program below runs on the mbed micro controller. If you have not looked at the getting started web page for the
-mbed go here. Otherwise you can study, cut'n'paste and use this program in the online embedded compiler. Hit compile
-and save the binary file onto your mbed mass storage device.
+The program below runs on the mbed micro controller. If you have not looked at the [getting started](https://os.mbed.com/getting-started/) web page for the
+mbed it will tell you how to get up and running. 
+
+Otherwise you can study, cut'n'paste and use this program in the online [embedded compiler](https://os.mbed.com/compiler/). Hit compile and save the binary file onto your mbed mass storage device.
 
 Once you have done this simply hit the reset button.
 
