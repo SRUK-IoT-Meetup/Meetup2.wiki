@@ -42,7 +42,7 @@ Find out [more here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/Taking-Firs
 
 The main thing for this month is learning about pull up and pull down resistors.
 Connecting them to a circuit. What they are for. The big take away is to learn about how not to damage circuits
-and what a short circuit is.
+and what a short circuit is. Go [here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/What-We-Will-Cover) for more details.
 
 
 ## Micro Controllers
