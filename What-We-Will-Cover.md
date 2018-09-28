@@ -18,10 +18,9 @@ Or if you like you can read below of the cut down version.
 
 ## LED Light
 
-The LED light you are using will have a slightly longer pin on one side which indicates a +ve leg as shown below. The short leg of our led will be connected to our GND pin.
+The LED light you are using will have a slightly longer pin on one side which indicates a +ve leg as shown below. The short leg of our led will be connected to our GND pin. See the diagram below taken from the ARM web site:
 
-
-
+![LED light diagram](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/led.png)
 
 The positive side will be connected to our resistor. Making sure we don't have a short by having a resistor between
 the LED and the GPIO pin.
@@ -41,6 +40,7 @@ of your resistor. The other end of the resistor should be on a spare column.
 Lastly connect your +ve LED pin to the end of your resistor.
 Do this for each resistor and LED light. Have a look at the photo below taken from the ARM website.
 
+![LEDs on a breadboard](https://github.com/SRUK-IoT-Meetup/assets/blob/master/images/rgb1.jpg)
 
 
 ## The Program
