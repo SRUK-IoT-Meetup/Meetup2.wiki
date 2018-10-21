@@ -1,31 +1,27 @@
-# Welcome to the Meetup2 wiki!
+# Welcome to the Meetup3 wiki!
 
 ![IoT Main Image](/SRUK-IoT-Meetup/assets/blob/master/images/iot-main.png)
 
-
-
-
-This details what we will try and cover in our first Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
+This details what we will try and cover in our second Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
 
 
 ## What We Will Do
 
-This meetup is all about getting setup. Learning the basics. Understanding basic concepts. There is no pressure to
-finish anything. And nobody to say you have to follow this guide - I believe this should be about learning and sharing
+This meetup is all about 1 wire bus protocols in micro controllers. We will look at the Blinkt LED light strip.
+It uses 2 wires to control many LED lights.
+
+The Wiki is all about why we need to use bus protocols on micro controllers. I'll not have time (or in depth knowledge) to go through the many bus protocols at can be used. But by picking a basic one that is used to control simple lights we can see why they are so important and why they are used - I believe this should be about learning and sharing
 in the initial stages. For this month here is the proposal:
 
 
 ### Get Setup
 
-From a range of micro controllers and mini computers - select one and see if you can get it setup with your Linux
-machine. We are targeting 4.
+Get a Blinkt light strip, understand the configuration, wiring of the pin's and how it can connect to a device. We are targeting 3.
 * Raspberry Pi
 * mbed from ARM
-* Artik from Samsung
 * Micropython from Micropython
 
-Get your kit setup on your desk. You should have a power supply, bread board, micro controllers, jumper wire,
-LED's and resistors. Get your full list [here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/Getting-Setup)
+Get your kit setup on your desk. You should have a power supply, blinkt light, raspberry pi 3, zero, micropython, or mbed board.
 
 
 ### Take First Steps
