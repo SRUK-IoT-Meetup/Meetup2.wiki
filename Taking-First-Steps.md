@@ -17,7 +17,7 @@ One way is to create an SRUK IOT directory then clone the repo you want. So from
 
 ```
 
-## Lear About LED's
+## Learn About LED's
 
 We will be using small low powered [LED lights](https://en.wikipedia.org/wiki/Light-emitting_diode).
 They are low power light emitting diodes. Simple fact is that being a diode it conducts in one direction.
