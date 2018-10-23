@@ -5,12 +5,11 @@
 This details what we will try and cover in our second Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
 
 
-
-This details what we will try and cover in our first Internet of Things meetup. It's WiKi, so open to everyone for updates and changes in the group.
-
 ## What We Will Do
 
 This meetup is all about getting setup. Learning the basics. Understanding basic concepts. There is no pressure to finish anything. And nobody to say you have to follow this guide - I believe this should be about learning and sharing in the initial stages. For this month here is the proposal:
+
+
 ### Get Setup
 
 From a range of micro controllers and mini computers - select one and see if you can get it setup with your Linux machine. We are targeting 4.
@@ -20,7 +19,7 @@ From a range of micro controllers and mini computers - select one and see if you
     Artik from Samsung
     Micropython from Micropython
 
-Get your kit setup on your desk. You should have a power supply, bread board, micro controllers, jumper wire, LED's and resistors. Get your full list here
+Get your kit setup on your desk. You should have a power supply, bread board, micro controllers, jumper wire, LED's and resistors. Get your full list [here](https://github.com/SRUK-IoT-Meetup/Meetup2/wiki/Getting-Setup)
 
 ### Take First Steps
 
