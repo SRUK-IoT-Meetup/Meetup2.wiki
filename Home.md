@@ -44,6 +44,6 @@ We are using 4 different types of micro controllers and miniature computers.
 * The [Raspberry Pi](https://www.raspberrypi.org/) version 3 and zero(W).
 * The ARM [Mbed](https://account.mbed.com)
 * Samsung [TizenRT](https://www.artik.io/)
-* [Micropython](https://micropython.org/) micro controller.
+* [Micropython](https://micropython.org/) micro controller....
 
  
